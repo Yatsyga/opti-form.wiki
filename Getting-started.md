@@ -1,3 +1,0 @@
-Welcome to the opti-form wiki!
-
-OptiForm is a React library that provides form management solutions, ensuring an immutable data structure for your forms. Designed with performance, strong TypeScript integration, and simplicity in mind, OptiForm creates an immutable data tree based on the provided types. Each leaf and branch of the form data includes methods to update its value, generating a new tree structure where only the modified nodes are updated.

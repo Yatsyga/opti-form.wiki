@@ -3,3 +3,12 @@ The `createObject` method is fundamental in OptiForm for initializing control da
 ### Props:
 It has same props as [`createBasic`](createBasic) method with additional props:
 - **fields** - it is a map of children controls data, created with [`createBasic`](createBasic), `createObject` or [`createArray`](createArray) methods.
+
+For example, for object control data { name: string, surname?: string } fields might look like:
+
+```typescript
+fields: {
+  name: createBasic({ noValueError: { message: 'required' } }),
+  surname: createBasic({}),
+}
+```

@@ -6,7 +6,7 @@ If `value === undefined` and `noValueError` was specified, then provided `noValu
 1. **value** - [`TControlValue<Value>`](TControlValue);
 2. **context** - if `usesContext === true` it is [`validation context`](ValidationContext), otherwise it is inferred as `never`
 
-### Expected return type is one of those:
+### Expected return type:
 1. [TControlError](TControlError);
 2. Promise<[TControlError](TControlError) | null> - in this case flag [`isValidating`](isValidating) will be set on control until promise is resolved;
 3. null - this means that control has passed validation.

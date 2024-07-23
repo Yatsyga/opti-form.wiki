@@ -1,6 +1,6 @@
 A validation callback that is called on value change. Is also called on [`validation context`](ValidationContext) change if in control data property `usesContext` was set as `true`.
 
-If value === `undefined` and `noValueError` was specified, then provided `noValueError` will be set on control as error, and validation callback will not be called.
+If `value === undefined` and `noValueError` was specified, then provided `noValueError` will be set on control as error, and validation callback will not be called.
 
 ### Arguments:
 1. **value** - [`TControlValue<Value>`](TControlValue);

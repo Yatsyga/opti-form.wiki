@@ -5,7 +5,7 @@ The `useOptiForm` method is the main hook of OptiForm. This hook creates form st
 - **Context** - optional, [`validation context type`](ValidationContext).
 
 ### Props:
-- **getFieldsData** - a callback that must return a map of top-level control data for fields, created with methods [`createBasic`](createBasic), [`createObject`](createObject) and [`createArray`](createArray) methods.
+- **getFieldsData** - a callback that must return a map of [control data](TControlData) for form top-level fields.
 
 For example:
 ```typescript

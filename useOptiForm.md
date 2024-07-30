@@ -26,7 +26,7 @@ useOptiForm<{ name: string, ids: number[] }>({
 
 ### Return props:
 - **value** - [`TControlValue<Value>`](TControlValue), current form value.
-- **fields** - map of top level form controls. For example:
+- **fields** - map of top level form [controls](TControl). For example:
 ```typescript
 useOptiForm<{ name: string, ids: number[] }>({
   getFieldsData: {
